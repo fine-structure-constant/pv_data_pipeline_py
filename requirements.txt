@@ -1,0 +1,6 @@
+requests>=2.32
+psycopg2-binary>=2.9
+beautifulsoup4>=4.12
+lxml>=5.0
+pypdf>=4.0
+

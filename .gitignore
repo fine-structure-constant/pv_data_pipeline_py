@@ -1,0 +1,11 @@
+data/raw/*
+data/text/*
+data/pdfs/*
+logs/*
+!data/raw/.gitkeep
+!data/text/.gitkeep
+!data/pdfs/.gitkeep
+!logs/.gitkeep
+__pycache__/
+*.pyc
+

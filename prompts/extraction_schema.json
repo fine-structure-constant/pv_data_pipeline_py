@@ -1,0 +1,59 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["records"],
+  "properties": {
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "perovskite_composition",
+          "solar_cell_structure",
+          "additive_abbreviation",
+          "additive_role",
+          "cas_number",
+          "pubchem_id",
+          "smiles",
+          "molecular_formula",
+          "molecular_weight",
+          "pce_before",
+          "pce_after",
+          "pce_delta_abs",
+          "pce_delta_relative_pct",
+          "stability_metric",
+          "stability_before",
+          "stability_after",
+          "device_area_cm2",
+          "evidence",
+          "source_section",
+          "confidence"
+        ],
+        "properties": {
+          "perovskite_composition": {"type": ["string", "null"]},
+          "solar_cell_structure": {"type": ["string", "null"]},
+          "additive_abbreviation": {"type": ["string", "null"]},
+          "additive_role": {"type": ["string", "null"]},
+          "cas_number": {"type": ["string", "null"]},
+          "pubchem_id": {"type": ["string", "null"]},
+          "smiles": {"type": ["string", "null"]},
+          "molecular_formula": {"type": ["string", "null"]},
+          "molecular_weight": {"type": ["string", "null"]},
+          "pce_before": {"type": ["number", "null"]},
+          "pce_after": {"type": ["number", "null"]},
+          "pce_delta_abs": {"type": ["number", "null"]},
+          "pce_delta_relative_pct": {"type": ["number", "null"]},
+          "stability_metric": {"type": ["string", "null"]},
+          "stability_before": {"type": ["string", "null"]},
+          "stability_after": {"type": ["string", "null"]},
+          "device_area_cm2": {"type": ["number", "null"]},
+          "evidence": {"type": ["string", "null"]},
+          "source_section": {"type": ["string", "null"]},
+          "confidence": {"type": ["number", "null"], "minimum": 0, "maximum": 1}
+        }
+      }
+    }
+  }
+}
+
